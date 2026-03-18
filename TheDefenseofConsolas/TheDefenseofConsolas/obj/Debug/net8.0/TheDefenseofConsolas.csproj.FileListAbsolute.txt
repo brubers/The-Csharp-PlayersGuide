@@ -1,0 +1,14 @@
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\bin\Debug\net8.0\TheDefenseofConsolas.exe
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\bin\Debug\net8.0\TheDefenseofConsolas.deps.json
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\bin\Debug\net8.0\TheDefenseofConsolas.runtimeconfig.json
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\bin\Debug\net8.0\TheDefenseofConsolas.dll
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\bin\Debug\net8.0\TheDefenseofConsolas.pdb
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\TheDefenseofConsolas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\TheDefenseofConsolas.AssemblyInfoInputs.cache
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\TheDefenseofConsolas.AssemblyInfo.cs
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\TheDefenseofConsolas.csproj.CoreCompileInputs.cache
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\TheDefenseofConsolas.dll
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\refint\TheDefenseofConsolas.dll
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\TheDefenseofConsolas.pdb
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\TheDefenseofConsolas.genruntimeconfig.cache
+C:\Users\bruna\source\repos\TheDefenseofConsolas\TheDefenseofConsolas\obj\Debug\net8.0\ref\TheDefenseofConsolas.dll

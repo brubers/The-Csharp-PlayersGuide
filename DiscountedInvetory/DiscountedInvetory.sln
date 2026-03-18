@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiscountedInvetory", "DiscountedInvetory\DiscountedInvetory.csproj", "{C210CA3C-F367-4CF7-A138-F8FC6196A2C5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C210CA3C-F367-4CF7-A138-F8FC6196A2C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C210CA3C-F367-4CF7-A138-F8FC6196A2C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C210CA3C-F367-4CF7-A138-F8FC6196A2C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C210CA3C-F367-4CF7-A138-F8FC6196A2C5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {168614E3-47F7-4610-A594-3E8C74C658B9}
+	EndGlobalSection
+EndGlobal

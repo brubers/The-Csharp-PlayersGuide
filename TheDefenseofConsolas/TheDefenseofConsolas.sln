@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheDefenseofConsolas", "TheDefenseofConsolas\TheDefenseofConsolas.csproj", "{9402B575-1332-475A-A1ED-4EDFF6071E5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9402B575-1332-475A-A1ED-4EDFF6071E5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9402B575-1332-475A-A1ED-4EDFF6071E5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9402B575-1332-475A-A1ED-4EDFF6071E5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9402B575-1332-475A-A1ED-4EDFF6071E5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C685997-4405-47EA-9555-EBF035DD14BC}
+	EndGlobalSection
+EndGlobal

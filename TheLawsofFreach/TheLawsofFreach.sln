@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheLawsofFreach", "TheLawsofFreach.csproj", "{76D71C63-FEC8-427F-9BB6-29FC668FA486}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76D71C63-FEC8-427F-9BB6-29FC668FA486}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76D71C63-FEC8-427F-9BB6-29FC668FA486}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76D71C63-FEC8-427F-9BB6-29FC668FA486}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76D71C63-FEC8-427F-9BB6-29FC668FA486}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D558FD43-0E25-48FC-BD57-221F0F4A8DC9}
+	EndGlobalSection
+EndGlobal

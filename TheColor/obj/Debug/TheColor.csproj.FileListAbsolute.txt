@@ -1,0 +1,7 @@
+C:\Users\bruna\source\The C# Players Guide\TheColor\bin\Debug\TheColor.exe.config
+C:\Users\bruna\source\The C# Players Guide\TheColor\bin\Debug\TheColor.exe
+C:\Users\bruna\source\The C# Players Guide\TheColor\bin\Debug\TheColor.pdb
+C:\Users\bruna\source\The C# Players Guide\TheColor\obj\Debug\TheColor.csproj.AssemblyReference.cache
+C:\Users\bruna\source\The C# Players Guide\TheColor\obj\Debug\TheColor.csproj.CoreCompileInputs.cache
+C:\Users\bruna\source\The C# Players Guide\TheColor\obj\Debug\TheColor.exe
+C:\Users\bruna\source\The C# Players Guide\TheColor\obj\Debug\TheColor.pdb

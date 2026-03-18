@@ -1,0 +1,14 @@
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\bin\Debug\net8.0\DiscountedInvetory.exe
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\bin\Debug\net8.0\DiscountedInvetory.deps.json
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\bin\Debug\net8.0\DiscountedInvetory.runtimeconfig.json
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\bin\Debug\net8.0\DiscountedInvetory.dll
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\bin\Debug\net8.0\DiscountedInvetory.pdb
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\DiscountedInvetory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\DiscountedInvetory.AssemblyInfoInputs.cache
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\DiscountedInvetory.AssemblyInfo.cs
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\DiscountedInvetory.csproj.CoreCompileInputs.cache
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\DiscountedInvetory.dll
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\refint\DiscountedInvetory.dll
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\DiscountedInvetory.pdb
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\DiscountedInvetory.genruntimeconfig.cache
+C:\Users\bruna\source\repos\DiscountedInvetory\DiscountedInvetory\obj\Debug\net8.0\ref\DiscountedInvetory.dll

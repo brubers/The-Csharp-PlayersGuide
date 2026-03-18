@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\pack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:pack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\water.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:water.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\rope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:rope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\bow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:bow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\arrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:arrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|c:\\users\\bruna\\source\\the c# players guide\\packinginventory\\sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB4E047-9D14-43F4-9073-0F7ED9E046F9}|PackingInventory.csproj|solutionrelative:sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pack.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Pack.cs",
+              "RelativeDocumentMoniker": "Pack.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Pack.cs",
+              "RelativeToolTip": "Pack.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:40:47.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sword.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Sword.cs",
+              "RelativeDocumentMoniker": "Sword.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Sword.cs",
+              "RelativeToolTip": "Sword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:40:02.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Food.cs",
+              "RelativeDocumentMoniker": "Food.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Food.cs",
+              "RelativeToolTip": "Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:39:24.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Water.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Water.cs",
+              "RelativeDocumentMoniker": "Water.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Water.cs",
+              "RelativeToolTip": "Water.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:39:07.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Rope.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Rope.cs",
+              "RelativeDocumentMoniker": "Rope.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Rope.cs",
+              "RelativeToolTip": "Rope.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:38:21.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bow.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Bow.cs",
+              "RelativeDocumentMoniker": "Bow.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Bow.cs",
+              "RelativeToolTip": "Bow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:37:58.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Arrow.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Arrow.cs",
+              "RelativeDocumentMoniker": "Arrow.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Arrow.cs",
+              "RelativeToolTip": "Arrow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:36:35.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryItem.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\InventoryItem.cs",
+              "RelativeDocumentMoniker": "InventoryItem.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\InventoryItem.cs",
+              "RelativeToolTip": "InventoryItem.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:21:01.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\bruna\\source\\The C# Players Guide\\PackingInventory\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwEAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:20:40.35Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

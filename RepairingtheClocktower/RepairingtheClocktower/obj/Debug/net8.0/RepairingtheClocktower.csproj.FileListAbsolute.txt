@@ -1,0 +1,14 @@
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\bin\Debug\net8.0\RepairingtheClocktower.exe
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\bin\Debug\net8.0\RepairingtheClocktower.deps.json
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\bin\Debug\net8.0\RepairingtheClocktower.runtimeconfig.json
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\bin\Debug\net8.0\RepairingtheClocktower.dll
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\bin\Debug\net8.0\RepairingtheClocktower.pdb
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\RepairingtheClocktower.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\RepairingtheClocktower.AssemblyInfoInputs.cache
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\RepairingtheClocktower.AssemblyInfo.cs
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\RepairingtheClocktower.csproj.CoreCompileInputs.cache
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\RepairingtheClocktower.dll
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\refint\RepairingtheClocktower.dll
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\RepairingtheClocktower.pdb
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\RepairingtheClocktower.genruntimeconfig.cache
+C:\Users\bruna\source\repos\RepairingtheClocktower\RepairingtheClocktower\obj\Debug\net8.0\ref\RepairingtheClocktower.dll
